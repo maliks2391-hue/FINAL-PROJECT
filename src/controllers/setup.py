@@ -23,6 +23,8 @@ setup(
             'ttc_node = controllers.ttc_node:main',
             'pid_node = controllers.pid_node:main',
             'gap_node = controllers.gap_node:main',
+            'opp_node = controllers.opp_node:main',
+            'lap_recorder = controllers.lap_recorder:main',
             'purepursuit_node = controllers.purepursuit_node:main',
             'rrt_node = controllers.rrt_node:main',
             'mpc_node = controllers.mpc_node:main',

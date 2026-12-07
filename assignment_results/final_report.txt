@@ -1,0 +1,32 @@
+F1TENTH ZANDVOORT MULTI-CAR OVERTAKING REACTIVE CONTROLLER REPORT
+=================================================================
+
+Track: Zandvoort (6 Static Obstacles + 4 Cars Inside Track)
+Consecutive Collision-Free Laps (Ego): 10/10
+Fastest Clean Lap: 119.350 s
+Total Elapsed Time: 1336.259 s
+Total Collisions Per Car (C1..C4): [0, 0, 0, 0]
+Total Clean Overtakes Inside Track: 10
+
+Lap 1: 142.500 s | Avg: 2.70 m/s | Dist: 385.26 m | Overtakes: 1
+Lap 2: 125.969 s | Avg: 3.03 m/s | Dist: 381.95 m | Overtakes: 1
+Lap 3: 126.439 s | Avg: 3.03 m/s | Dist: 383.58 m | Overtakes: 1
+Lap 4: 142.930 s | Avg: 2.69 m/s | Dist: 385.17 m | Overtakes: 1
+Lap 5: 133.655 s | Avg: 2.88 m/s | Dist: 384.48 m | Overtakes: 1
+Lap 6: 139.715 s | Avg: 2.76 m/s | Dist: 385.10 m | Overtakes: 1
+Lap 7: 121.990 s | Avg: 3.13 m/s | Dist: 381.44 m | Overtakes: 1
+Lap 8: 164.080 s | Avg: 2.35 m/s | Dist: 385.82 m | Overtakes: 1
+Lap 9: 119.350 s | Avg: 3.19 m/s | Dist: 381.29 m | Overtakes: 1
+Lap 10: 119.631 s | Avg: 3.20 m/s | Dist: 383.22 m | Overtakes: 1
+
+Overtake Events:
+  Overtake #1: Ego passed Car 4 on Lap 1 at 116.26 s
+  Overtake #2: Ego passed Car 2 on Lap 2 at 242.00 s
+  Overtake #3: Ego passed Car 3 on Lap 3 at 360.10 s
+  Overtake #4: Ego passed Car 4 on Lap 4 at 511.45 s
+  Overtake #5: Ego passed Car 2 on Lap 5 at 636.76 s
+  Overtake #6: Ego passed Car 3 on Lap 6 at 784.94 s
+  Overtake #7: Ego passed Car 4 on Lap 7 at 906.99 s
+  Overtake #8: Ego passed Car 2 on Lap 8 at 1070.83 s
+  Overtake #9: Ego passed Car 3 on Lap 9 at 1190.32 s
+  Overtake #10: Ego passed Car 4 on Lap 10 at 1302.36 s

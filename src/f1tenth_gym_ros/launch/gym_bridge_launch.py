@@ -35,7 +35,8 @@ def generate_launch_description():
         'sim.yaml'
         )
     config_dict = yaml.safe_load(open(config, 'r'))
-    has_opp = config_dict['bridge']['ros__parameters']['num_agent'] > 1
+    num_agent = int(config_dict['bridge']['ros__parameters']['num_agent'])
+    has_opp = num_agent > 1
     teleop = config_dict['bridge']['ros__parameters']['kb_teleop']
 
     bridge_node = Node(
@@ -91,5 +92,21 @@ def generate_launch_description():
     ld.add_action(ego_robot_publisher)
     if has_opp:
         ld.add_action(opp_robot_publisher)
+    if num_agent >= 3:
+        ld.add_action(Node(
+            package='robot_state_publisher',
+            executable='robot_state_publisher',
+            name='car3_robot_state_publisher',
+            parameters=[{'robot_description': Command(['xacro ', os.path.join(get_package_share_directory('f1tenth_gym_ros'), 'launch', 'car3_racecar.xacro')])}],
+            remappings=[('/robot_description', 'car3_robot_description')]
+        ))
+    if num_agent >= 4:
+        ld.add_action(Node(
+            package='robot_state_publisher',
+            executable='robot_state_publisher',
+            name='car4_robot_state_publisher',
+            parameters=[{'robot_description': Command(['xacro ', os.path.join(get_package_share_directory('f1tenth_gym_ros'), 'launch', 'car4_racecar.xacro')])}],
+            remappings=[('/robot_description', 'car4_robot_description')]
+        ))
 
     return ld

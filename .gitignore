@@ -52,3 +52,31 @@ qtcreator-*
 # Catkin custom files
 CATKIN_IGNORE
 
+
+# Large simulation recordings - keep locally, not on GitHub
+*.db3
+*.db3.zstd
+*.mcap
+*.mp4
+*.bag
+
+# Local ROS simulation recordings
+/f1tenth_10_lap_run/
+/assignment_results/zandvoort_two_car_10laps/
+/assignment_results/evidence/
+/assignment_results/zandvoort_4car_bag/
+
+# Old submission archives
+/F1Tenth_Final_Submission.zip
+/F1Tenth_Submission.zip
+
+# Local backups and temporary files
+/backups/
+**/*.bak
+**/*.backup
+**/*.orig_bak
+**/*.before_*
+**/*.pre_fix_backup
+**/final_backup/
+**/__pycache__/
+*.pyc
