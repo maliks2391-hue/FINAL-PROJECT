@@ -313,8 +313,8 @@ https://github.com/user-attachments/assets/1961d6bf-369a-4c58-9654-8d4c7cdefe19
 
 ## Zandvoort Assignment – Video Demonstration
 
-Watch the YouTube demonstration of the Zandvoort F1TENTH project:
+**Watch the project demonstration:** [CLICK HERE TO WATCH ON YOUTUBE](https://youtu.be/OPWm8NGiOaI)
 
-[![Watch the Zandvoort assignment video](https://img.youtube.com/vi/OPWm8NGiOaI/0.jpg)](https://youtu.be/OPWm8NGiOaI)
+[![Zandvoort F1TENTH project video thumbnail](https://img.youtube.com/vi/OPWm8NGiOaI/hqdefault.jpg)](https://youtu.be/OPWm8NGiOaI)
 
-[Open the video on YouTube](https://youtu.be/OPWm8NGiOaI)
+> GitHub README pages do not play YouTube videos inline. Select the thumbnail or the link above to open the video on YouTube.
