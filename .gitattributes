@@ -1,0 +1,1 @@
+assignment_results/evidence/zandvoort_obstacle_run/*.db3 filter=lfs diff=lfs merge=lfs -text
