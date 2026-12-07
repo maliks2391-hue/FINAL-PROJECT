@@ -310,3 +310,11 @@ To move the vehicle in the simulator, use the following keys:
 - `.`: to move backward and to the right
 
 https://github.com/user-attachments/assets/1961d6bf-369a-4c58-9654-8d4c7cdefe19
+
+## Zandvoort Assignment – Video Demonstration
+
+Watch the YouTube demonstration of the Zandvoort F1TENTH project:
+
+[![Watch the Zandvoort assignment video](https://img.youtube.com/vi/OPWm8NGiOaI/0.jpg)](https://youtu.be/OPWm8NGiOaI)
+
+[Open the video on YouTube](https://youtu.be/OPWm8NGiOaI)
